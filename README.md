@@ -42,7 +42,7 @@ Answers are grounded in forum content, with source links. Guardrails keep use on
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/careersng-ai.git
+   git clone https://github.com/Numba1ne/careersng-ai.git
    cd careersng-ai
    ```
 
@@ -244,7 +244,7 @@ If you use this project in academic work, you can cite it as:
 @software{careersng_ai_chat,
   title = {CareersNG AI Chat},
   year = {2025},
-  url = {https://github.com/YOUR_USERNAME/careersng-ai},
+  url = {https://github.com/Numba1ne/careersng-ai},
   note = {RAG-powered chat over CareersNG forum content}
 }
 ```
@@ -253,7 +253,7 @@ If you use this project in academic work, you can cite it as:
 
 ## Contact
 
-- **Repository**: [GitHub](https://github.com/YOUR_USERNAME/careersng-ai)
+- **Repository**: [GitHub](https://github.com/Numba1ne/careersng-ai)
 - **Issues**: Open an issue in the repo for bugs or feature requests.
 
 ---
